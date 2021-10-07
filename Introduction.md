@@ -1,0 +1,1 @@
+Incremental Game merupakan game dimana player mendapatkan coin ketika mengklik objek coin tersebut. Game ini membutuhkan penyimpanan firebase di cloud sehingga dapat menyimpan coin player tersebut secara real time.
